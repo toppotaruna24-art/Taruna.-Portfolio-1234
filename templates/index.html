@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Taruna Toppo | Professional Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">Taruna Toppo</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<!-- HOME / HERO -->
+<section id="home" class="hero">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- LEFT CONTENT -->
+            <div class="col-md-6 text-center text-md-start">
+                <h1>Hi, I'm <span>Taruna Toppo</span></h1>
+                <p>Python & Web Developer</p>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary me-3">Hire Me</a>
+
+                    <!-- Resume Download -->
+                    <a href="{{ url_for('static', filename='resume/resume.docx') }}"
+                       class="btn btn-outline-light"
+                       download>
+                        Download Resume
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="col-md-6 text-center mt-4 mt-md-0">
+                <div class="profile-pic-wrapper">
+                    <img src="{{ url_for('static', filename='images/profile.jpeg') }}"
+                         alt="Taruna Toppo"
+                         class="profile-pic">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section container">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-text">
+        I am a passionate web developer specializing in Python and Flask.
+        I enjoy building responsive, clean, and scalable web applications
+        with modern technologies.
+    </p>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="bg-light section">
+    <div class="container">
+        <h2>Skills</h2>
+
+        <div class="row justify-content-center g-4 text-center">
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="skill-box">Python</div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="skill-box">Flask</div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="skill-box">HTML & CSS</div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="skill-box">JavaScript</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section container">
+    <h2 class="section-title">Projects</h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card project-card">
+                <div class="card-body">
+                    <h5 class="card-title">Portfolio Website</h5>
+                    <p class="card-text">Professional portfolio built using Flask.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card project-card">
+                <div class="card-body">
+                    <h5 class="card-title">Student Management System</h5>
+                    <p class="card-text">CRUD-based Python application.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card project-card">
+                <div class="card-body">
+                    <h5 class="card-title">Data Analysis</h5>
+                    <p class="card-text">Analysis using Pandas & NumPy.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section contact-section">
+    <div class="container text-center">
+        <h2 class="section-title text-white">Contact Me</h2>
+        <p>Email: <strong>taruna@example.com</strong></p>
+        <p>GitHub: <strong>github.com/taruna</strong></p>
+    </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    © 2025 Taruna Toppo | All Rights Reserved
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
